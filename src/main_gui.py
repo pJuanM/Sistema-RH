@@ -361,7 +361,25 @@ def juntar_excel_func(status_callback=None):
             )
         
         print("=" * 60)
-        
+
+        messagebox.showinfo(
+            "JUNTAR EXCEL",
+            f"""Processo concluído com sucesso!
+
+        Arquivo criado:
+        {arquivo_saida.name}
+
+        Abas processadas:
+        {len(abas_processadas)}
+
+        Registros gerados:
+        {len(df_final)}
+
+        Abas ignoradas:
+        {len(abas_ignoradas)}
+        """
+        )
+
         return True
         
     except Exception as e:
