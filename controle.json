@@ -1,5 +1,5 @@
 {
-    "ativo": false,
+    "ativo": true,
     "usuario": "NAIANE",
     "senha_hash": "pbkdf2_sha256$310000$ef6201881c69c3fc0c7f1f457de13de0$6798fc5d41d34e0ea7cc09af48cd09d33c4c939a7497950cf3ab629c61f50808"
 }
